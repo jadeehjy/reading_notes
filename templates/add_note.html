@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow-sm">
+            <div class="card-header bg-success text-white">Add New Reading Note</div>
+            <div class="card-body">
+                <form action="/add" method="POST">
+                    <div class="mb-3">
+                        <label class="form-label">Book Title</label>
+                        <input type="text" class="form-control" name="title" required placeholder="e.g. Diplomacy">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Author</label>
+                        <input type="text" class="form-control" name="author" required placeholder="e.g. Henry Kissinger">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Chapter</label>
+                        <input type="text" class="form-control" name="chapter" required placeholder="e.g. Chapter 1">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Key Points</label>
+                        <textarea class="form-control" name="key_points" rows="4" required placeholder="Write down your reading summary and key points here"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-success">Save Note</button>
+                    <a href="/" class="btn btn-secondary">Back to Home</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
